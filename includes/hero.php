@@ -1,10 +1,10 @@
 <section class="hero" id="home">
-<h1 class="visually-hidden">Master the Markets with BK Traders</h1>
+<h1 class="hero-title">Master<br/>the Markets</h1>
 <div class="wrap hero-grid">
 <p class="hero-kicker">Education <span>·</span> Insight <span>·</span> Freedom</p>
 <div class="hero-content">
 <p class="hero-promise">Learn to earn from anywhere, for life.</p>
-<p class="sub">Whether you're an expert or beginner in forex and futures, Boris Schlossberg and Kathy Lien bring 20+ years of Wall Street experience to take your trading to the next level.</p>
+<p class="sub">Whether you're an expert or beginner in forex and futures, Boris Schlossberg brings 20+ years of Wall Street experience to take your trading to the next level.</p>
 <div class="hero-ctas">
 <a class="btn btn-gold" href="https://bktradertools.com/discord">Join Our Free Discord<img alt="" aria-hidden="true" class="btn-icon btn-icon-discord" src="images/discord.png"/></a>
 <span class="free-corner-wrap"><a class="btn btn-ghost" href="https://bktradertools.com/intel">Live Daily Intel</a><span class="free-corner-flag">FREE</span></span>

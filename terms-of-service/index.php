@@ -21,7 +21,7 @@ $legalContent = <<<'HTML'
 <h2>Subscriptions, Cancellations, Refunds and Licensing</h2>
 <p>Seminar and software sales are final. No refund is issued if you cannot attend a seminar. If you do not attend, the payment may be used as a credit toward future seminars or other products and services. If you do not wish to use the credit, a 50% cancellation fee will be deducted from the refund. Video sales are final with no refund.</p>
 <p>Purchasers of any BKForex.com DVD, CD-ROM, software, book or other product agree that they are the end user and may not rent, lease, resell or otherwise distribute the content or video in any venue. Products may not be resold through an online auction, classified forum or other resale venue.</p>
-<p>While Kathy, Boris and the team strive to provide services every trading day, there may be days when service cannot be provided due to internet problems, weather, other acts of nature, holidays, medical or health reasons, or travel.</p>
+<p>While Boris and the team strive to provide services every trading day, there may be days when service cannot be provided due to internet problems, weather, other acts of nature, holidays, medical or health reasons, or travel.</p>
 <p>All cancellation requests must be sent by email to <a href="mailto:support@bkforex.com">support@bkforex.com</a>.</p>
 <p>The individual subscriptions you have with us make up the whole of your membership. Nonpayment for any individual product or service may result in suspension or termination of access to all products and services until open balances are resolved.</p>
 <h2>Additional Terms of Use</h2>

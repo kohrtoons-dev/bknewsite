@@ -16,7 +16,7 @@
 <span class="pricing-plan-icon" aria-hidden="true">LIVE</span>
 </div>
 <h3>INDICATORS</h3>
-<p class="pricing-description">Daily access to Kathy and Boris, actionable trade ideas, premium indicators and the full BK trading community.</p>
+<p class="pricing-description">Daily access to Boris, actionable trade ideas, premium indicators and the full BK trading community.</p>
 <div class="pricing-price"><sup>$</sup><strong>149</strong><span>per month</span></div>
 <ul class="pricing-features">
 <li>Members only ZIP indicator</li>
@@ -24,7 +24,7 @@
 <li>ZIP Pro Training Videos</li>
 <li>Dots Pro Training Videos</li>
 <li>Boris futures and indices trading room</li>
-<li>Kathy's macro heatmap</li>
+<li>Macro heatmap</li>
 </ul>
 <a class="btn btn-gold" href="https://www.fluxcharts.com/creator/bktraders">Start Active Trader</a>
 <small>Monthly recurring subscription</small>
@@ -40,12 +40,12 @@
 <p class="pricing-description">Three months of live coaching. Learn a fresh strategy each month and how to apply it to your account and prop-firm challenges.</p>
 <div class="pricing-price"><sup>$</sup><strong>397</strong><span>per 3 months</span></div>
 <ul class="pricing-features">
-<li>Kathy's realtime forex trade ideas</li>
+<li>Realtime forex trade ideas</li>
 <li>Three months of live strategy coaching</li>
 <li>Learn a new strategy every month</li>
 <li>Pro trading videos</li>
 <li>Private members only discord</li>
-<li>Direct line to Boris and Kathy</li>
+<li>Direct line to Boris</li>
 </ul>
 <a class="btn btn-gold" href="https://go.bktraders.com/access-bk-coaching-v1">Join the Coaching Club</a>
 <small>Billed every three months.</small>
@@ -56,14 +56,14 @@
 <div class="pricing-tools-copy">
 <span class="pricing-kicker">Premium Indicators + Tools</span>
 <h3>INDICATORS BEST DEAL</h3>
-<p>Daily access to Kathy and Boris, actionable trade ideas, premium indicators and the full BK trading community.</p>
+<p>Daily access to Boris, actionable trade ideas, premium indicators and the full BK trading community.</p>
 <ul class="pricing-tools-features">
 <li>Members only ZIP indicator</li>
 <li>Members only Dots indicators</li>
 <li>ZIP Pro Training Videos</li>
 <li>Dots Pro Training Videos</li>
 <li>Boris futures and indices trading room</li>
-<li>Kathy's macro heatmap</li>
+<li>Macro heatmap</li>
 </ul>
 </div>
 <div class="pricing-term-grid">

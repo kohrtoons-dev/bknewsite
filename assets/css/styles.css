@@ -93,7 +93,7 @@
   }
 
   /* ============ HERO ============ */
-  .hero{--hero-copy-left:9.35%;--hero-copy-width:40%;position:relative;width:100%;max-width:1600px;aspect-ratio:1710/810;margin:0 auto;padding:0;overflow:hidden;background-color:#010812;background-image:url('../../images/hero-market.jpg');background-repeat:no-repeat;background-size:100% auto;background-position:center 90%}
+  .hero{--hero-copy-left:9.35%;--hero-copy-width:40%;position:relative;width:100%;max-width:1600px;aspect-ratio:1710/810;margin:0 auto;padding:0;overflow:hidden;background-color:#010812;background-image:url('../../images/Boris_hero.jpg');background-repeat:no-repeat;background-size:100% auto;background-position:center 90%}
   .hero::before{content:"";position:absolute;inset:0;background:linear-gradient(rgba(16,92,154,.055) 1px,transparent 1px),linear-gradient(90deg,rgba(16,92,154,.045) 1px,transparent 1px);background-size:54px 54px;mask-image:linear-gradient(90deg,#000,transparent 70%);pointer-events:none}
   .hero::after{content:"";position:absolute;left:4%;right:4%;bottom:0;height:2px;background:linear-gradient(90deg,transparent 0%,rgba(22,143,223,.12) 8%,#168fdf 25%,#62c0ff 50%,#168fdf 75%,rgba(22,143,223,.12) 92%,transparent 100%);box-shadow:0 0 10px rgba(20,125,202,.75);pointer-events:none}
   .hero-grid{position:relative;display:block;width:100%;max-width:none;height:100%;padding:0;z-index:1}
@@ -323,7 +323,7 @@
   .intro-course-photo{position:relative;height:285px;margin:1px 1px 0;overflow:hidden;clip-path:polygon(9px 0,calc(100% - 9px) 0,100% 9px,100% 100%,0 100%,0 9px)}
   .intro-course-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 58%,rgba(2,11,22,.92));pointer-events:none}
   .intro-course-photo img{width:100%;height:100%;object-fit:cover;object-position:center 18%}
-  .intro-course-kathy .intro-course-photo img{object-position:center 15%}
+  .intro-course-timing .intro-course-photo img{object-position:center 15%}
   .intro-course-card-head{position:relative;min-height:154px;padding:28px 155px 22px 30px;border-bottom:1px solid rgba(98,192,255,.42);background:linear-gradient(135deg,#09243e 0%,#0b5f98 62%,#075487 100%);box-shadow:inset 0 1px rgba(98,192,255,.16),inset 0 -1px rgba(0,0,0,.25)}
   .education-section .intro-course-card .body{position:relative;min-height:0;padding:24px 30px 28px}
   .intro-course-icon{position:absolute;top:25px;right:28px;z-index:0;isolation:isolate;display:flex;width:96px;height:96px;align-items:center;justify-content:center;background:#168edb;color:#ffd970;clip-path:polygon(11px 0,calc(100% - 11px) 0,100% 11px,100% calc(100% - 11px),calc(100% - 11px) 100%,11px 100%,0 calc(100% - 11px),0 11px);filter:drop-shadow(0 0 10px rgba(22,142,219,.34))}
@@ -334,10 +334,10 @@
   .intro-course-meta{margin:10px 0 14px;color:#62c0ff;font-size:15px;font-weight:700;letter-spacing:.5px;text-transform:uppercase}
   .intro-course-card p{font-size:16px;line-height:1.5}
   .intro-course-cta{align-self:flex-start;min-width:190px;margin-top:22px}
-  .intro-course-kathy .body{overflow:hidden;isolation:isolate}
-  .intro-course-kathy .body::after{content:"";position:absolute;z-index:2;inset:auto 0 0;height:72%;pointer-events:none;background:linear-gradient(0deg,rgba(1,8,18,.59) 0%,rgba(3,29,52,.54) 23%,rgba(8,79,126,.28) 48%,rgba(22,142,219,.07) 70%,transparent 100%);mix-blend-mode:multiply}
-  .intro-course-kathy .body>p,.intro-course-kathy .intro-course-cta{position:relative;z-index:3}
-  .market-timing-kathy{position:absolute;z-index:1;right:10px;bottom:-46px;width:238px;height:auto;pointer-events:none;opacity:.92;filter:saturate(.88) contrast(1.1) brightness(.82) drop-shadow(-12px 7px 18px rgba(0,0,0,.72)) drop-shadow(0 0 13px rgba(22,142,219,.34))}
+  .intro-course-timing .body{overflow:hidden;isolation:isolate}
+  .intro-course-timing .body::after{content:"";position:absolute;z-index:2;inset:auto 0 0;height:72%;pointer-events:none;background:linear-gradient(0deg,rgba(1,8,18,.59) 0%,rgba(3,29,52,.54) 23%,rgba(8,79,126,.28) 48%,rgba(22,142,219,.07) 70%,transparent 100%);mix-blend-mode:multiply}
+  .intro-course-timing .body>p,.intro-course-timing .intro-course-cta{position:relative;z-index:3}
+  .market-timing-portrait{position:absolute;z-index:1;right:10px;bottom:-46px;width:238px;height:auto;pointer-events:none;opacity:.92;filter:saturate(.88) contrast(1.1) brightness(.82) drop-shadow(-12px 7px 18px rgba(0,0,0,.72)) drop-shadow(0 0 13px rgba(22,142,219,.34))}
   .education-next-heading{margin:58px 0 18px;padding:0 0 16px;border-bottom:1px solid rgba(22,142,219,.42);background:transparent;clip-path:none;filter:none}
   .education-next-heading>span{background:#168edb;color:#d9efff;filter:drop-shadow(0 0 7px rgba(22,142,219,.28))}
   .education-paths{display:grid;gap:16px}
@@ -361,7 +361,7 @@
     .education-section .intro-course-card .body{min-height:0;padding:30px}
     .intro-course-icon{top:28px;right:28px;width:92px;height:92px}
     .intro-course-icon svg{width:60px;height:60px}
-    .market-timing-kathy{bottom:-44px;width:225px}
+    .market-timing-portrait{bottom:-44px;width:225px}
     .course-wide{grid-template-columns:180px minmax(0,1fr)}
     .course-wide .body{grid-template-columns:1fr 175px;gap:22px;padding:26px}
   }
@@ -371,7 +371,7 @@
     .education-section .intro-course-card .body{min-height:0}
     .intro-course-icon{width:92px;height:92px}
     .intro-course-icon svg{width:60px;height:60px}
-    .market-timing-kathy{bottom:-42px;width:215px}
+    .market-timing-portrait{bottom:-42px;width:215px}
     .course-wide{grid-template-columns:1fr}
     .course-wide .thumb{height:82px;min-height:82px;border-right:0;border-bottom:1px solid rgba(22,142,219,.46)}
     .course-wide .body{grid-template-columns:1fr}
@@ -388,7 +388,7 @@
     .intro-course-icon{top:24px;right:22px;width:68px;height:68px}
     .intro-course-icon svg{width:44px;height:44px}
     .intro-course-card h3,.course-wide h3{font-size:26px}
-    .market-timing-kathy{right:-24px;bottom:-38px;width:175px;opacity:.76}
+    .market-timing-portrait{right:-24px;bottom:-38px;width:175px;opacity:.76}
     .course-wide-action,.course-wide-action .btn-sm{width:100%}
   }
 
@@ -802,7 +802,7 @@
     .live-media .yt-text strong{font-size:25px}
     .yt-logo{width:76px}
     .yt-text strong{font-size:20px}
-    .hero{padding-top:49%;background-image:url('../../images/hero-market.jpg');background-position:center -5.05vw}
+    .hero{padding-top:49%;background-image:url('../../images/Boris_hero.jpg');background-position:center -5.05vw}
     .hero-grid{margin-top:-8vw}
     .hero-content{width:100%}
     .hero-kicker{top:3.2vw;font-size:13px;letter-spacing:4px}
@@ -823,3 +823,23 @@
     .promo .btn{width:100%}
   }
   a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+
+/* Solo mentor layout */
+.hero{aspect-ratio:auto;min-height:650px;padding:64px 0;background-image:linear-gradient(90deg,#010812 42%,transparent 70%),url('../../images/Boris_hero.jpg');background-size:100% 100%,55% auto;background-position:center,right center}
+.hero-title{position:relative;z-index:1;margin:0 0 24px 9.35%;max-width:45%;font-size:clamp(54px,6vw,96px);line-height:.95;text-transform:uppercase;color:#eef7ff}
+.hero-grid{height:auto}
+.hero-kicker{position:static;margin:0 0 18px 9.35%;max-width:45%;letter-spacing:3px}
+.hero-content{position:relative;top:auto;left:auto;margin-left:9.35%;width:43%}
+.profiles{grid-template-columns:minmax(0,800px);justify-content:start}
+.reviews{grid-template-columns:repeat(2,minmax(0,1fr))}
+.market-timing-portrait{position:relative;display:block;right:auto;bottom:auto;width:100%;max-width:280px;height:auto;margin:20px auto;opacity:1;filter:none;border-radius:6px}
+.intro-course-timing .body::after{display:none}
+@media(max-width:800px){
+ .hero{padding:36px 0;background-image:none;min-height:0}
+ .hero-title{margin:0 6% 20px;max-width:none;font-size:clamp(48px,10vw,76px)}
+ .hero-grid{padding:0}
+ .hero-kicker{position:static;margin:0 6% 20px;max-width:none;font-size:13px;letter-spacing:2px}
+ .hero-content{position:static;width:auto;margin:0 6%}
+ .hero::before{position:relative;display:block;inset:auto;width:88%;height:300px;margin:0 auto 28px;background:url('../../images/Boris_hero.jpg') center 25%/cover no-repeat;mask-image:none}
+ .reviews{grid-template-columns:1fr}
+}

@@ -5,8 +5,8 @@
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <!-- BK Traders Homepage v34 (modern dark) -->
 <title>BK Traders | Futures &amp; Forex Trading Indicators, Courses &amp; Daily Live Trading</title>
-<meta content="Learn futures and forex trading with Boris Schlossberg and Kathy Lien. Explore premium indicators, practical courses, live market analysis and Daily Intel." name="description"/>
-<meta content="BK Traders, futures trading education, forex trading education, trading indicators, market analysis, Boris Schlossberg, Kathy Lien, trading courses" name="keywords"/>
+<meta content="Learn futures and forex trading with Boris Schlossberg. Explore premium indicators, practical courses, live market analysis and Daily Intel." name="description"/>
+<meta content="BK Traders, futures trading education, forex trading education, trading indicators, market analysis, Boris Schlossberg, trading courses" name="keywords"/>
 <meta content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1" name="robots"/>
 <link href="https://www.bktraders.com/" rel="canonical"/>
 <link href="favicon.ico" rel="icon" sizes="any"/>

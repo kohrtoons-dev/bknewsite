@@ -1,6 +1,6 @@
 # BK Traders
 
-BK Traders provides futures and forex trading education, indicators, courses, broker and prop-firm comparisons, and weekday live market analysis from Boris Schlossberg and Kathy Lien.
+BK Traders provides futures and forex trading education, indicators, courses, broker and prop-firm comparisons, and weekday live market analysis from Boris Schlossberg.
 
 ## Primary pages
 

@@ -3,7 +3,7 @@
 <div class="live-copy">
 <div class="live-dot">Live Every Trading Day</div>
 <h2>Trade Live With Us on YouTube</h2>
-<p>Join Boris and Kathy every weekday for pre-market analysis, live trades and real-time Q&amp;A. Free for everyone.</p>
+<p>Join Boris every weekday for pre-market analysis, live trades and real-time Q&amp;A. Free for everyone.</p>
 <div class="live-meta">
 <div class="live-meta-item"><span class="live-meta-label">Days</span><strong>Weekdays</strong></div>
 <div class="live-meta-item"><span class="live-meta-label">Time</span><strong>6:00 AM ET</strong></div>

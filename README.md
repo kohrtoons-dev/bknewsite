@@ -5,7 +5,7 @@
 - `assets/css/styles.css` — site styles, responsive layout, sticky header and ticker
 - `assets/js/site.js` — header scroll state, accessible mobile navigation, ticker loop and reveal effects
 - `images/` — localized site images and media logos
-- `images/hero-market.jpg` — responsive hero artwork with the display headline embedded
+- `images/Boris_hero.jpg` — solo portrait used in the hero and mentor profile
 - `_old/bktraders_home_v34.html` — untouched original
 
 ## Daily Intel cron setup (cPanel LAMP)

@@ -4,7 +4,7 @@
 <div class="foot-grid">
 <div style="max-width:280px">
 <h4>BKTraders</h4>
-<p>Trade Smarter, Not Harder. Professional trading education, indicators and live coaching from Boris Schlossberg and Kathy Lien.</p>
+<p>Trade Smarter, Not Harder. Professional trading education, indicators and live coaching from Boris Schlossberg.</p>
 </div>
 <div>
 <h4>Navigate</h4>

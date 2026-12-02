@@ -18,8 +18,8 @@
 </div>
 <div class="card indicator-card indicator-card-zip">
 <span class="tag">Forex</span>
-<h3>Kathy ZIP Strategy</h3>
-<p>Kathy's go-to momentum forex trading strategy. ZIP combines higher-timeframe bias, multi-timeframe confirmation, and momentum-based entry signals to find the triple-A forex trading opportunities.</p>
+<h3>ZIP Strategy</h3>
+<p>A momentum forex trading strategy. ZIP combines higher-timeframe bias, multi-timeframe confirmation, and momentum-based entry signals to find the triple-A forex trading opportunities.</p>
 <a class="btn btn-gold indicator-cta" href="https://www.fluxcharts.com/creator/bkzip">Explore ZIP Strategy &rarr;</a>
 </div>
 </div>
